@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services - Utama Sinergi Sejati</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Bebas+Neue&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #111111;
+            --muted-text-color: #666666;
+            --border-color: #e5e5e5;
+            --surface-color: #f7f7f7;
+        }
+        .dark {
+            --bg-color: #111111;
+            --text-color: #ffffff;
+            --muted-text-color: #999999;
+            --border-color: #333333;
+            --surface-color: #1a1a1a;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'wght' 200, 'FILL' 0;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        'background': 'var(--bg-color)',
+                        'text': 'var(--text-color)',
+                        'muted': 'var(--muted-text-color)',
+                        'border': 'var(--border-color)',
+                        'surface': 'var(--surface-color)',
+                    },
+                    fontFamily: {
+                        display: ["Bebas Neue", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="font-body text-text bg-background antialiased">
+<nav class="fixed top-0 left-0 w-full z-50 py-4 px-4 sm:px-6 lg:px-8 bg-background/80 backdrop-blur-md border-b border-border">
+<div class="max-w-7xl mx-auto flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="text-3xl font-display text-text tracking-[0.1em]">USS</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-muted hover:text-text transition-colors duration-300 uppercase tracking-widest" href="#">Home</a>
+<a class="text-sm font-medium text-muted hover:text-text transition-colors duration-300 uppercase tracking-widest" href="#">About</a>
+<a class="text-sm font-medium text-text hover:opacity-60 transition-opacity duration-300 uppercase tracking-widest" href="#">Service</a>
+<a class="text-sm font-medium text-muted hover:text-text transition-colors duration-300 uppercase tracking-widest" href="#">Portfolio</a>
+</div>
+<a class="hidden md:inline-block bg-text text-background font-medium py-3 px-6 text-xs uppercase tracking-widest hover:opacity-80 transition-opacity duration-300" href="#">
+            Contact
+        </a>
+<button class="md:hidden text-text">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<header class="relative pt-40 pb-20 md:pt-48 md:pb-28">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h1 class="text-7xl md:text-8xl lg:text-9xl font-display text-text leading-none tracking-wide max-w-5xl">
+            Solutions We Provide For Your Business
+        </h1>
+<div class="mt-8">
+<a class="inline-block border border-text text-text text-sm font-medium py-3 px-6 uppercase tracking-widest hover:bg-text hover:text-background transition-colors duration-300" href="#">View Our Product</a>
+</div>
+</div>
+</header>
+<section class="py-20 md:py-28 bg-surface border-y border-border">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-4">
+<h2 class="text-6xl md:text-7xl font-display text-text leading-tight tracking-wide">Our Competence</h2>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-10">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">settings_input_component</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Distributor Provider Industrial Computer &amp; Automation Equipment</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">screen_share</span>
+<div>
+<h3 class="font-semibold text-text text-lg">SCADA HMI Industries (Supervision Control and Data Acquisition)</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">developer_mode</span>
+<div>
+<h3 class="font-semibold text-text text-lg">PLC Programming</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">view_kanban</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Andon System</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">lan</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Information Technology (IT) &amp; Software Engineering</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">integration_instructions</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Software Implementation &amp; Integration</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">hub</span>
+<div>
+<h3 class="font-semibold text-text text-lg">System Integrator</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">monitoring</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Industrial Remote Monitoring</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">memory</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Electronics &amp; Instrument Technology</h3>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-3xl text-muted mt-1">savings</span>
+<div>
+<h3 class="font-semibold text-text text-lg">Cost Effective Remote Monitoring System</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-28 bg-background">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-6xl md:text-7xl font-display text-text leading-tight tracking-wide mb-16 text-center">Our Product Application</h2>
+<div class="space-y-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+<div class="flex flex-col items-start gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">devices</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Application Solution</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide">Web Application, Mobile Application &amp; Desktop Application</h3>
+<p class="text-lg text-muted">Deliver Exceptional User Experiences across Web, Mobile, &amp; Desktop Applications. As Well as Transform Your Ideas Into reality Whith the Web, Mobile, &amp; Desktop Applications Customized According to Your Needs.</p>
+</div>
+<div class="border border-border p-8 md:p-12 space-y-6">
+<div class="flex items-start gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">view_kanban</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Application Solution</h4>
+</div>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">Andon System</h3>
+<ul class="space-y-2 text-muted list-disc list-inside">
+<li>Realtime system that can help users quickly</li>
+<li>Production data is stored securely and easily accessible when needed</li>
+<li>Easy to operate and can be set up as desired</li>
+</ul>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+<div class="border border-border p-8 md:p-12 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">local_shipping</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Application Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">Fleet Management System</h3>
+<p class="text-muted">The tracking feature of fleet and driver activities is carried out at any time through an integrated system and the fleet maintenance process used can be checked directly through the application.</p>
+</div>
+<div class="border border-border p-8 md:p-12 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">screen_share</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Application Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">Supervisory Control and Data Acquisition (SCADA)</h3>
+<p class="text-muted mb-4">Supervisory Control and Cata Ccquisition (SCADA) is a system of software and hardware elements that allows industrial organizations to:</p>
+<ul class="space-y-2 text-muted list-disc list-inside">
+<li>Control industrial processes locally or at remote locations</li>
+<li>Monitor, gather, and process real-time data</li>
+<li>Directly interact with devices such as sensors, valves, pumps, motors, and more through human-machine interface (HMI) software</li>
+<li>Record events into a log file</li>
+</ul>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+<div class="border border-border p-8 md:p-12 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">inventory_2</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Application Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">Wellintech Products</h3>
+<p class="text-muted">WellinTech, established in 1997, is an automation software enterprise with the most powerful R&amp;D strength in Asia focusing on industrial automation software. WellinTech provides automation software platforms such as SCADA, MES, Historian, standalone DAQ platforms, and IoT Platforms. WellinTech has the most complete industrial automation software product line in the world. From the low end to the high end, from SCADA, Historian to MES, WellinTech developed a variety of products for businesses of all scales and automation industries.</p>
+</div>
+<div class="border border-border p-8 md:p-12 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">business_center</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Application Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">Asset Management</h3>
+<p class="text-muted">Enterprise asset management software that helps organizations manage their physical assets, including equipment, facilities, vehicles, and infrastructure. It provides features for asset tracking, work order management, preventive maintenance, and inventory management.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-28 bg-surface border-y border-border">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-6xl md:text-7xl font-display text-text leading-tight tracking-wide mb-16 text-center">Our Product Industrial IoT</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="border border-border p-8 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">security</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Industrial IoT Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">Security and Safety System</h3>
+<p class="text-muted">Security and Safety System are systems created to detect intrusion (home invasion, unauthorised entry) into a specific area or building. The majority of security systems serve as systems for intrusion/burglary protection, but some of them are combined with safety system include fire protection, Gas detection.</p>
+<ul class="space-y-2 text-muted list-disc list-inside">
+<li>Access Control</li>
+<li>Fire Alarm System</li>
+<li>CCTV System</li>
+</ul>
+</div>
+<div class="border border-border p-8 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">garage_home</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Industrial IoT Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">One Gate System</h3>
+<p class="text-muted">Maintaining your parking management system is fairly easy. Efficient parking management allows for greater flexibility in the use of parking spaces. Creative solutions are implemented to allow employees to manage and access time slots independently according to their needs, and the parking policies you have set.</p>
+</div>
+<div class="border border-border p-8 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">lightbulb</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Industrial IoT Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">USS Tower Lamp</h3>
+<p class="text-muted">Easily identify objects using remote and tower light. Using a micro controller connected to a tower light to make it easier to find objects over long distances, there is no need to search for objects with difficulty</p>
+</div>
+<div class="border border-border p-8 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-muted">track_changes</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Industrial IoT Solution</h4>
+</div>
+<h3 class="text-3xl font-display text-text leading-tight tracking-wide">RENITY ARTEMIS Ultra Wide Band</h3>
+<p class="text-muted">RENITY ARTEMIS solutions offer the same accurate tracking and high-precision positioning capabilities to protect valuable assets and individuals. Our solutions combine Ultra-wideband (UWB) radio-based communications, accurate floor mapping, TDOA processing, and data science computing. This unique combination makes RENITY ARTEMIS the most accurate indoor positioning technology for real-time tracking and tracing analysis.</p>
+</div>
+</div>
+<div class="text-center mt-16">
+<a class="inline-block border border-text text-text text-sm font-medium py-3 px-6 uppercase tracking-widest hover:bg-text hover:text-background transition-colors duration-300" href="#">View Our Product</a>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-28 bg-text text-background">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-6xl md:text-8xl font-display leading-none tracking-wide">
+            We are Very Innovative For All Industrial Business
+        </h2>
+</div>
+</section>
+<footer class="bg-background text-muted pt-20 pb-8 border-t border-border" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<div class="space-y-4">
+<h2 class="text-3xl font-display text-text tracking-[0.1em]">USS</h2>
+</div>
+<div>
+<h4 class="text-text font-bold uppercase tracking-wider mb-6 text-sm">Quick Links</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="hover:text-text transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-text transition-colors" href="#">About</a></li>
+<li><a class="hover:text-text transition-colors" href="#">Service</a></li>
+<li><a class="hover:text-text transition-colors" href="#">Portpolio</a></li>
+<li><a class="hover:text-text transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-text font-bold uppercase tracking-wider mb-6 text-sm">Contact Us</h4>
+<ul class="space-y-3 text-sm">
+<li>Marketing Support : +62 821 2732 3259</li>
+<li>Technical Support : +62 821 2732 3259</li>
+<li>Customer Support : info@uss.co.id</li>
+</ul>
+</div>
+<div>
+<h4 class="text-text font-bold uppercase tracking-wider mb-6 text-sm">Location</h4>
+<ul class="space-y-4 text-sm">
+<li>
+<strong class="text-text block mb-1">Bandung Office:</strong>
+                        Jalan Bahagia I Nomor 17 Maleber, Andir, Bandung 40184
+                    </li>
+<li>
+<strong class="text-text block mb-1">Workshop:</strong>
+                        Jl. Yupiter Barat XXII No.H2 No.71, Sekejati, Kec. Buahbatu, Kota Bandung, Jawa Barat 40286 +62 821 2732 3259
+                    </li>
+<li>
+<strong class="text-text block mb-1">Surabaya Office:</strong>
+                        Jl. Ngagel Wasana I no.35 RT 02 / RW 02, Baratajaya, Gubeng. Surabaya 60284 031-5029990
+                    </li>
+</ul>
+</div>
+</div>
+<div class="border-t border-border pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-center">
+<p>Copyrights © 2023 All Rights Reserved by UTAMA SINERGI SEJATI, PT.</p>
+<div class="mt-4 sm:mt-0 space-x-4">
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Utama Sinergi Sejati</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Bebas+Neue&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #111111;
+            --muted-text-color: #666666;
+            --border-color: #e5e5e5;
+            --surface-color: #f7f7f7;
+        }
+        .dark {
+            --bg-color: #111111;
+            --text-color: #ffffff;
+            --muted-text-color: #999999;
+            --border-color: #333333;
+            --surface-color: #1a1a1a;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'wght' 200, 'FILL' 0;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        'background': 'var(--bg-color)',
+                        'text': 'var(--text-color)',
+                        'muted': 'var(--muted-text-color)',
+                        'border': 'var(--border-color)',
+                        'surface': 'var(--surface-color)',
+                    },
+                    fontFamily: {
+                        display: ["Bebas Neue", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="font-body text-text bg-background antialiased">
+<nav class="fixed top-0 left-0 w-full z-50 py-4 px-4 sm:px-6 lg:px-8 bg-background/80 backdrop-blur-md border-b border-border">
+<div class="max-w-7xl mx-auto flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="text-3xl font-display text-text tracking-[0.1em]">USS</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-muted hover:text-text transition-colors duration-300 uppercase tracking-widest" href="#">Home</a>
+<a class="text-sm font-medium text-muted hover:text-text transition-colors duration-300 uppercase tracking-widest" href="#">About</a>
+<a class="text-sm font-medium text-muted hover:text-text transition-colors duration-300 uppercase tracking-widest" href="#">Service</a>
+<a class="text-sm font-medium text-text hover:opacity-60 transition-opacity duration-300 uppercase tracking-widest" href="#">Portfolio</a>
+</div>
+<a class="hidden md:inline-block bg-text text-background font-medium py-3 px-6 text-xs uppercase tracking-widest hover:opacity-80 transition-opacity duration-300" href="#">
+            Contact
+        </a>
+<button class="md:hidden text-text">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<header class="relative pt-40 pb-20 md:pt-48 md:pb-28">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h1 class="text-7xl md:text-8xl lg:text-9xl font-display text-text leading-none tracking-wide max-w-5xl">
+            Get the perfect solution
+        </h1>
+<div class="mt-8">
+<a class="inline-block border border-text text-text text-sm font-medium py-3 px-6 uppercase tracking-widest hover:bg-text hover:text-background transition-colors duration-300" href="#">View Our Product</a>
+</div>
+</div>
+</header>
+<main>
+<section class="py-20 md:py-28 bg-background">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 md:space-y-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
+<div class="md:col-span-7 aspect-[4/3] bg-surface border border-border overflow-hidden">
+<img alt="Sliding Door Project" class="w-full h-full object-cover" src="sliding-door.jpg"/>
+</div>
+<div class="md:col-span-5">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">door_sliding</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">PT Sanghiang Perkasa</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">Sliding Door</h3>
+<p class="text-lg text-muted mb-6">Sliding glass doors are a durable and friendly entrance door solution.</p>
+<p class="text-muted">Automatic sliding doors are designed with attractive framing and sleek styling to complement any entry. Sliding glass doors are a durable and friendly entrance door solution. Automated sliding doors makes hands-free access easy. We offer silent and smooth door opening.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
+<div class="md:col-span-7 md:order-2 aspect-[4/3] bg-surface border border-border overflow-hidden">
+<img alt="One Gate System Project" class="w-full h-full object-cover" src="one-gate-system.jpg"/>
+</div>
+<div class="md:col-span-5 md:order-1">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">garage_home</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">Rumah Sakit Mitra Kasih</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">One Gate System</h3>
+<p class="text-lg text-muted mb-6">Maintaining your parking management system is fairly easy.</p>
+<p class="text-muted">Efficient parking management allows for greater flexibility in the use of parking spaces. Creative solutions are implemented to allow employees to manage and access time slots independently according to their needs, and the parking policies you have set.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+<div>
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">light</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">PT. Panasonic Gobel Energy Indonesia (PECGI)</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">USS Tower Lamp</h3>
+<p class="text-lg text-muted mb-6">Easily identify objects using remote and tower light</p>
+<p class="text-muted">Using a micro controller connected to a tower light to make it easier to find objects over long distances, there is no need to search for objects with difficulty</p>
+</div>
+<div class="aspect-square bg-surface border border-border overflow-hidden">
+<img alt="USS Tower Lamp Project" class="w-full h-full object-cover" src="uss-towerlamp.png"/>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12 items-stretch">
+<div class="lg:col-span-2 aspect-video lg:aspect-auto bg-surface border border-border overflow-hidden">
+<img alt="Fleet Management System Project" class="w-full h-full object-cover" src="fleet-management.png"/>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">local_shipping</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">PT. Kalimantan Prima Persada</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">Fleet Management System</h3>
+<p class="text-lg text-muted mb-6">Track your fleet anywhere, anytime</p>
+<p class="text-muted">The tracking feature of fleet and driver activities is carried out at any time through an integrated system and the fleet maintenance process used can be checked directly through the application.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
+<div class="md:col-span-5">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">notifications_active</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">PT. Shiroki Indonesia</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">Andon System</h3>
+<p class="text-lg text-muted mb-6">Andon refers to a tool used to inform and warn workers about problems that occur in the production process.</p>
+<p class="text-muted">Andon is part of implementing Jidoka in the workplace. Jidoka is defined as “automation with human touch”. To implement Jidoka, a team must have the ability to find abnormal conditions on the production line and stop production as needed. Andon empowers operators to recognize problems and take the initiative to stop working without waiting for management to make a decision.</p>
+</div>
+<div class="md:col-span-7 aspect-[4/3] bg-surface border border-border overflow-hidden">
+<img alt="Andon System Project" class="w-full h-full object-cover" src="andon-system.jpg"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start">
+<div class="space-y-8">
+<div class="aspect-video bg-surface border border-border overflow-hidden">
+<img alt="Alarm System Project" class="w-full h-full object-cover" src="alarm-system.png"/>
+</div>
+<div>
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">emergency</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">PT. Pertamina EP</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">Alarm System</h3>
+<p class="text-lg text-muted mb-6">Fire detection system automatically by looking at changes that occur in the surrounding environment related to fire.</p>
+<p class="text-muted">Changes that may occur for example are the appearance of smoke, increasing room temperature, and the appearance of fire or gas. Therefore, a fire alarm system is always equipped with sensors that are sensitive to the presence of smoke, heat, fire, and gas.</p>
+</div>
+</div>
+<div class="space-y-8">
+<div class="aspect-video bg-surface border border-border overflow-hidden">
+<img alt="Fire Alarm &amp; Gas Detection System Project" class="w-full h-full object-cover" src="fire-alarm.jpg"/>
+</div>
+<div>
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-4xl text-muted">local_fire_department</span>
+<h4 class="text-sm uppercase tracking-widest font-medium text-muted">PT. Indonesia Power</h4>
+</div>
+<h3 class="text-4xl lg:text-5xl font-display text-text leading-tight tracking-wide mb-4">Fire Alarm &amp; Gas Detection System</h3>
+<p class="text-lg text-muted mb-6">Fire &amp; Gas systems are designed to monitor environmental conditions and detect those variations that can be associated with an incipient fire or gas leakage.</p>
+<p class="text-muted">Most of the time the F&amp;G system is formed by one or more control panels each of which is interconnected with field detectors, signaling units and actuators.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<section class="py-20 md:py-28 bg-text text-background">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-6xl md:text-8xl font-display leading-none tracking-wide">
+            We are Very Innovative For All Industrial Business
+        </h2>
+</div>
+</section>
+<footer class="bg-background text-muted pt-20 pb-8 border-t border-border" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<div class="space-y-4">
+<h2 class="text-3xl font-display text-text tracking-[0.1em]">USS</h2>
+</div>
+<div>
+<h4 class="text-text font-bold uppercase tracking-wider mb-6 text-sm">Quick Links</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="hover:text-text transition-colors" href="indu-.html">Home</a></li>
+<li><a class="hover:text-text transition-colors" href="about.html">About</a></li>
+<li><a class="hover:text-text transition-colors" href="services.html">Service</a></li>
+<li><a class="hover:text-text transition-colors" href="#">Portpolio</a></li>
+<li><a class="hover:text-text transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-text font-bold uppercase tracking-wider mb-6 text-sm">Contact Us</h4>
+<ul class="space-y-3 text-sm">
+<li>Marketing Support : +62 821 2732 3259</li>
+<li>Technical Support : +62 821 2732 3259</li>
+<li>Customer Support : info@uss.co.id</li>
+</ul>
+</div>
+<div>
+<h4 class="text-text font-bold uppercase tracking-wider mb-6 text-sm">Location</h4>
+<ul class="space-y-4 text-sm">
+<li>
+<strong class="text-text block mb-1">Bandung Office:</strong>
+                        Jalan Bahagia I Nomor 17 Maleber, Andir, Bandung 40184
+                    </li>
+<li>
+<strong class="text-text block mb-1">Workshop:</strong>
+                        Jl. Yupiter Barat XXII No.H2 No.71, Sekejati, Kec. Buahbatu, Kota Bandung, Jawa Barat 40286 +62 821 2732 3259
+                    </li>
+<li>
+<strong class="text-text block mb-1">Surabaya Office:</strong>
+                        Jl. Ngagel Wasana I no.35 RT 02 / RW 02, Baratajaya, Gubeng. Surabaya 60284 031-5029990
+                    </li>
+</ul>
+</div>
+</div>
+<div class="border-t border-border pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-center">
+<p>Copyrights © 2023 All Rights Reserved by UTAMA SINERGI SEJATI, PT.</p>
+<div class="mt-4 sm:mt-0 space-x-4">
+</div>
+</div>
+</div>
+</footer>
+</body></html>

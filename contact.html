@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - Industrial Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#000000",
+              "background-light": "#F8F8F8",
+              "background-dark": "#121212",
+            },
+            fontFamily: {
+              display: ["Roboto", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0px",
+            },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200 font-display transition-colors duration-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<header class="py-8">
+<div class="flex justify-between items-center">
+<div class="flex items-center space-x-4">
+<svg class="w-8 h-8 text-black dark:text-white" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M2 7L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M22 7L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 22V12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M17 4.5L7 9.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="text-xl font-bold tracking-wider text-black dark:text-white">PT Utama Sinergi Sejati</span>
+</div>
+<nav class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-widest text-gray-500 dark:text-gray-400"><a class="hover:text-black dark:hover:text-white" href="portfolio.html">PRODUCT</a>
+<a class="hover:text-black dark:hover:text-white" href="services.html">MANUFACTURER</a>
+<a class="text-black dark:text-white" href="#">CONTACT</a>
+</nav>
+<div class="flex items-center space-x-4">
+<span class="text-sm font-medium tracking-widest text-gray-500 dark:text-gray-400">EN</span>
+<button class="md:hidden">
+<span class="material-symbols-outlined text-black dark:text-white">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="py-16 md:py-24">
+<div class="text-center mb-16 md:mb-24">
+<p class="text-sm uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-4">Contact Us</p>
+<h1 class="text-4xl md:text-6xl font-light text-black dark:text-white leading-tight max-w-4xl mx-auto">We Provide Best Services. Need Help?</h1>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 border-t border-gray-300 dark:border-gray-700 pt-12 mb-16 md:mb-24">
+<div class="text-center md:text-left">
+<h3 class="text-lg font-medium text-black dark:text-white mb-2">Marketing Support</h3>
+<p class="text-gray-600 dark:text-gray-400">+62 821 2732 3259</p>
+</div>
+<div class="text-center md:text-left">
+<h3 class="text-lg font-medium text-black dark:text-white mb-2">Technical Support</h3>
+<p class="text-gray-600 dark:text-gray-400">+62 821 2732 3259</p>
+</div>
+<div class="text-center md:text-left">
+<h3 class="text-lg font-medium text-black dark:text-white mb-2">Customer Support</h3>
+<p class="text-gray-600 dark:text-gray-400">info@uss.co.id</p>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24">
+<div>
+<h2 class="text-3xl md:text-4xl font-light text-black dark:text-white mb-8">Drop us a line:</h2>
+<form action="#" class="space-y-8" method="POST">
+<div>
+<label class="text-sm text-gray-500 dark:text-gray-400" for="name">Your name</label>
+<input class="w-full bg-transparent border-0 border-b border-gray-400 dark:border-gray-600 focus:ring-0 focus:border-black dark:focus:border-white text-black dark:text-white pb-2" id="name" name="name" type="text"/>
+</div>
+<div>
+<label class="text-sm text-gray-500 dark:text-gray-400" for="email">E-mail</label>
+<input class="w-full bg-transparent border-0 border-b border-gray-400 dark:border-gray-600 focus:ring-0 focus:border-black dark:focus:border-white text-black dark:text-white pb-2" id="email" name="email" type="email"/>
+</div>
+<div>
+<label class="text-sm text-gray-500 dark:text-gray-400" for="message">Text here</label>
+<textarea class="w-full bg-transparent border-0 border-b border-gray-400 dark:border-gray-600 focus:ring-0 focus:border-black dark:focus:border-white text-black dark:text-white pb-2" id="message" name="message" rows="3"></textarea>
+</div>
+<div class="pt-4">
+<button class="w-full bg-primary text-white py-4 text-center text-sm font-medium tracking-wider" type="submit">Send message</button>
+</div>
+</form>
+</div>
+<div class="space-y-10">
+<div>
+<h4 class="font-medium text-black dark:text-white mb-2">Bandung Office</h4>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Jalan Bahagia I Nomor 17 Maleber, Andir, Bandung 40184</p>
+</div>
+<div>
+<h4 class="font-medium text-black dark:text-white mb-2">Workshop</h4>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Jl. Yupiter Barat XXII No.H2 No.71, Sekejati, Kec. Buahbatu, Kota Bandung, Jawa Barat 40286</p>
+</div>
+<div>
+<h4 class="font-medium text-black dark:text-white mb-2">Surabaya Office</h4>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">Jalan Ngagel Wasana I Nomor 35, RT 02 / RW 02, Baratajaya, Gubeng. Surabaya 60284.</p>
+</div>
+<div class="pt-4 space-y-2">
+<p class="text-gray-600 dark:text-gray-400"><span class="font-medium text-black dark:text-white">Email Address:</span> info@uss.co.id</p>
+<p class="text-gray-600 dark:text-gray-400"><span class="font-medium text-black dark:text-white">Hotline Number:</span> +62 821 2732 3259</p>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-gray-300 dark:border-gray-700 py-16 md:py-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2">
+<div class="flex items-center space-x-4 mb-4">
+<svg class="w-8 h-8 text-black dark:text-white" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M2 7L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M22 7L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 22V12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M17 4.5L7 9.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="text-xl font-bold tracking-wider text-black dark:text-white">PT Utama Sinergi Sejati</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 max-w-md">We are Very Innovative For All Industrial Business</p>
+</div>
+<div>
+<h4 class="font-bold text-black dark:text-white mb-4">Quick Links</h4>
+<ul class="space-y-2 text-gray-600 dark:text-gray-400">
+<li><a class="hover:text-black dark:hover:text-white" href="#">Home</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">About Us</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">Services</a></li>
+<li><a class="hover:text-black dark:hover:text-white" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-black dark:text-white mb-4">Contact Us</h4>
+<ul class="space-y-2 text-gray-600 dark:text-gray-400">
+<li>info@uss.co.id</li>
+<li>+62 821 2732 3259</li>
+<li>
+<p>Jl. Bahagia I No. 17, Bandung</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-gray-300 dark:border-gray-700 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500 dark:text-gray-400">
+<p>Copyright © 2024. All rights reserved.</p>
+<p class="mt-2 sm:mt-0">Design and code by MUG</p>
+</div>
+</footer>
+</div>
+
+</body></html>
